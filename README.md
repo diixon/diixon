@@ -8,6 +8,13 @@ Excel. Final-year student in Computers and AI at Sohag University, graduating in
 
 ## Projects
 
+**[f1-stream](https://github.com/diixon/f1-stream)**
+An event-time streaming pipeline over Formula 1 timing data. The OpenF1 feed lands on Kafka,
+is checked against a declared schema, windowed with a per-partition watermark, and written to
+Postgres through an idempotent sink. 27,949 events replayed in 8.3 s, 4 dead-lettered, 1,007
+aggregate rows. Every number comes from a replay of a recorded session; Docker Compose and
+live mode are written but were never exercised.
+
 **[fpl-data-engineering](https://github.com/diixon/fpl-data-engineering)**
 A pipeline for Fantasy Premier League data. The API payload lands in PostgreSQL as raw
 JSONB, gets typed in a Silver layer, and ends in Gold tables built for a dashboard. 17
